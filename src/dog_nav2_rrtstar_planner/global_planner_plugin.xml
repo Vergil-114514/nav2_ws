@@ -1,0 +1,8 @@
+<library path="dog_nav2_rrtstar_planner">
+  <class
+    name="dog_nav2_rrtstar_planner/RRTStarPlanner"
+    type="dog_nav2_rrtstar_planner::RRTStarPlanner"
+    base_class_type="nav2_core::GlobalPlanner">
+    <description>RRT* global planner for Nav2 Costmap2D.</description>
+  </class>
+</library>
