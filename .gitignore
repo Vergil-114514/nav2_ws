@@ -7,7 +7,7 @@ log/
 .idea/
 .vscode/
 .junie/
-
+/docx
 # Python caches
 __pycache__/
 *.py[cod]
