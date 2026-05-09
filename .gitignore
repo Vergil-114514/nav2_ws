@@ -1,0 +1,19 @@
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+
+# IDE and local workspace settings
+.idea/
+.vscode/
+.junie/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS / editor temporary files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
