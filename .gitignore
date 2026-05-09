@@ -3,11 +3,13 @@ build/
 install/
 log/
 
+# Local docs
+docs/
+
 # IDE and local workspace settings
 .idea/
 .vscode/
 .junie/
-docs/
 # Python caches
 __pycache__/
 *.py[cod]
